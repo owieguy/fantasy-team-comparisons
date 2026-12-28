@@ -1,20 +1,20 @@
 {
   "season": 2026,
-  "generated_at": "2026-12-22T20:32:25.349363+00:00",
-  "display_week": 15,
+  "generated_at": "2026-12-28T18:57:02.409831+00:00",
+  "display_week": 16,
   "owner_left": "Harry",
   "owner_right": "Jamie",
   "totals_left": {
-    "wins": 64,
-    "losses": 34,
+    "wins": 67,
+    "losses": 37,
     "ties": 0,
-    "pct": 0.653
+    "pct": 0.644
   },
   "totals_right": {
-    "wins": 47,
-    "losses": 50,
+    "wins": 51,
+    "losses": 53,
     "ties": 1,
-    "pct": 0.485
+    "pct": 0.49
   },
   "rows_left": [
     {
@@ -22,11 +22,11 @@
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sf.png",
       "record": {
         "wins": 13,
-        "losses": 1,
+        "losses": 2,
         "ties": 0,
-        "pct": 0.929
+        "pct": 0.867
       },
-      "this_week_delta": 1,
+      "this_week_delta": -1,
       "game_log": [
         {
           "week": 1,
@@ -139,131 +139,14 @@
           "team_score": 31,
           "opp_score": 21,
           "result": "W"
-        }
-      ]
-    },
-    {
-      "team": "DEN",
-      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/den.png",
-      "record": {
-        "wins": 11,
-        "losses": 3,
-        "ties": 0,
-        "pct": 0.786
-      },
-      "this_week_delta": 1,
-      "game_log": [
+        },
         {
-          "week": 1,
+          "week": 16,
           "opponent": "KC",
           "home": false,
-          "team_score": 10,
-          "opp_score": 31,
+          "team_score": 9,
+          "opp_score": 20,
           "result": "L"
-        },
-        {
-          "week": 2,
-          "opponent": "JAX",
-          "home": true,
-          "team_score": 20,
-          "opp_score": 13,
-          "result": "W"
-        },
-        {
-          "week": 3,
-          "opponent": "LAR",
-          "home": true,
-          "team_score": 30,
-          "opp_score": 26,
-          "result": "W"
-        },
-        {
-          "week": 4,
-          "opponent": "SF",
-          "home": false,
-          "team_score": 14,
-          "opp_score": 24,
-          "result": "L"
-        },
-        {
-          "week": 5,
-          "opponent": "LAC",
-          "home": false,
-          "team_score": 23,
-          "opp_score": 17,
-          "result": "W"
-        },
-        {
-          "week": 6,
-          "opponent": "SEA",
-          "home": true,
-          "team_score": 17,
-          "opp_score": 14,
-          "result": "W"
-        },
-        {
-          "week": 7,
-          "opponent": "ARI",
-          "home": false,
-          "team_score": 30,
-          "opp_score": 16,
-          "result": "W"
-        },
-        {
-          "week": 8,
-          "opponent": "KC",
-          "home": true,
-          "team_score": 28,
-          "opp_score": 24,
-          "result": "W"
-        },
-        {
-          "week": 9,
-          "opponent": "CAR",
-          "home": false,
-          "team_score": 26,
-          "opp_score": 21,
-          "result": "W"
-        },
-        {
-          "week": 11,
-          "opponent": "LV",
-          "home": true,
-          "team_score": 38,
-          "opp_score": 24,
-          "result": "W"
-        },
-        {
-          "week": 12,
-          "opponent": "PIT",
-          "home": false,
-          "team_score": 5,
-          "opp_score": 27,
-          "result": "L"
-        },
-        {
-          "week": 13,
-          "opponent": "MIA",
-          "home": true,
-          "team_score": 41,
-          "opp_score": 10,
-          "result": "W"
-        },
-        {
-          "week": 14,
-          "opponent": "NYJ",
-          "home": false,
-          "team_score": 24,
-          "opp_score": 22,
-          "result": "W"
-        },
-        {
-          "week": 15,
-          "opponent": "LV",
-          "home": false,
-          "team_score": 31,
-          "opp_score": 30,
-          "result": "W"
         }
       ]
     },
@@ -276,7 +159,7 @@
         "ties": 0,
         "pct": 0.786
       },
-      "this_week_delta": 1,
+      "this_week_delta": null,
       "game_log": [
         {
           "week": 1,
@@ -393,13 +276,146 @@
       ]
     },
     {
+      "team": "DEN",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/den.png",
+      "record": {
+        "wins": 11,
+        "losses": 4,
+        "ties": 0,
+        "pct": 0.733
+      },
+      "this_week_delta": -1,
+      "game_log": [
+        {
+          "week": 1,
+          "opponent": "KC",
+          "home": false,
+          "team_score": 10,
+          "opp_score": 31,
+          "result": "L"
+        },
+        {
+          "week": 2,
+          "opponent": "JAX",
+          "home": true,
+          "team_score": 20,
+          "opp_score": 13,
+          "result": "W"
+        },
+        {
+          "week": 3,
+          "opponent": "LAR",
+          "home": true,
+          "team_score": 30,
+          "opp_score": 26,
+          "result": "W"
+        },
+        {
+          "week": 4,
+          "opponent": "SF",
+          "home": false,
+          "team_score": 14,
+          "opp_score": 24,
+          "result": "L"
+        },
+        {
+          "week": 5,
+          "opponent": "LAC",
+          "home": false,
+          "team_score": 23,
+          "opp_score": 17,
+          "result": "W"
+        },
+        {
+          "week": 6,
+          "opponent": "SEA",
+          "home": true,
+          "team_score": 17,
+          "opp_score": 14,
+          "result": "W"
+        },
+        {
+          "week": 7,
+          "opponent": "ARI",
+          "home": false,
+          "team_score": 30,
+          "opp_score": 16,
+          "result": "W"
+        },
+        {
+          "week": 8,
+          "opponent": "KC",
+          "home": true,
+          "team_score": 28,
+          "opp_score": 24,
+          "result": "W"
+        },
+        {
+          "week": 9,
+          "opponent": "CAR",
+          "home": false,
+          "team_score": 26,
+          "opp_score": 21,
+          "result": "W"
+        },
+        {
+          "week": 11,
+          "opponent": "LV",
+          "home": true,
+          "team_score": 38,
+          "opp_score": 24,
+          "result": "W"
+        },
+        {
+          "week": 12,
+          "opponent": "PIT",
+          "home": false,
+          "team_score": 5,
+          "opp_score": 27,
+          "result": "L"
+        },
+        {
+          "week": 13,
+          "opponent": "MIA",
+          "home": true,
+          "team_score": 41,
+          "opp_score": 10,
+          "result": "W"
+        },
+        {
+          "week": 14,
+          "opponent": "NYJ",
+          "home": false,
+          "team_score": 24,
+          "opp_score": 22,
+          "result": "W"
+        },
+        {
+          "week": 15,
+          "opponent": "LV",
+          "home": false,
+          "team_score": 31,
+          "opp_score": 30,
+          "result": "W"
+        },
+        {
+          "week": 16,
+          "opponent": "BUF",
+          "home": true,
+          "team_score": 20,
+          "opp_score": 24,
+          "result": "L"
+        }
+      ]
+    },
+    {
       "team": "JAX",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/jax.png",
       "record": {
-        "wins": 10,
+        "wins": 11,
         "losses": 4,
         "ties": 0,
-        "pct": 0.714
+        "pct": 0.733
       },
       "this_week_delta": 1,
       "game_log": [
@@ -514,6 +530,14 @@
           "team_score": 16,
           "opp_score": 10,
           "result": "W"
+        },
+        {
+          "week": 16,
+          "opponent": "DAL",
+          "home": false,
+          "team_score": 30,
+          "opp_score": 24,
+          "result": "W"
         }
       ]
     },
@@ -521,10 +545,10 @@
       "team": "SEA",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sea.png",
       "record": {
-        "wins": 9,
+        "wins": 10,
         "losses": 5,
         "ties": 0,
-        "pct": 0.643
+        "pct": 0.667
       },
       "this_week_delta": 1,
       "game_log": [
@@ -639,6 +663,147 @@
           "team_score": 25,
           "opp_score": 17,
           "result": "W"
+        },
+        {
+          "week": 16,
+          "opponent": "LAR",
+          "home": true,
+          "team_score": 20,
+          "opp_score": 13,
+          "result": "W"
+        }
+      ]
+    },
+    {
+      "team": "HOU",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/hou.png",
+      "record": {
+        "wins": 6,
+        "losses": 9,
+        "ties": 0,
+        "pct": 0.4
+      },
+      "this_week_delta": 1,
+      "game_log": [
+        {
+          "week": 1,
+          "opponent": "BUF",
+          "home": true,
+          "team_score": 31,
+          "opp_score": 36,
+          "result": "L"
+        },
+        {
+          "week": 2,
+          "opponent": "CIN",
+          "home": true,
+          "team_score": 6,
+          "opp_score": 20,
+          "result": "L"
+        },
+        {
+          "week": 3,
+          "opponent": "IND",
+          "home": false,
+          "team_score": 17,
+          "opp_score": 19,
+          "result": "L"
+        },
+        {
+          "week": 4,
+          "opponent": "DAL",
+          "home": true,
+          "team_score": 30,
+          "opp_score": 34,
+          "result": "L"
+        },
+        {
+          "week": 5,
+          "opponent": "TEN",
+          "home": false,
+          "team_score": 26,
+          "opp_score": 3,
+          "result": "W"
+        },
+        {
+          "week": 6,
+          "opponent": "JAX",
+          "home": false,
+          "team_score": 34,
+          "opp_score": 31,
+          "result": "W"
+        },
+        {
+          "week": 7,
+          "opponent": "NYG",
+          "home": true,
+          "team_score": 21,
+          "opp_score": 27,
+          "result": "L"
+        },
+        {
+          "week": 9,
+          "opponent": "LAC",
+          "home": false,
+          "team_score": 44,
+          "opp_score": 22,
+          "result": "W"
+        },
+        {
+          "week": 10,
+          "opponent": "CLE",
+          "home": false,
+          "team_score": 24,
+          "opp_score": 27,
+          "result": "L"
+        },
+        {
+          "week": 11,
+          "opponent": "IND",
+          "home": true,
+          "team_score": 26,
+          "opp_score": 3,
+          "result": "W"
+        },
+        {
+          "week": 12,
+          "opponent": "BAL",
+          "home": true,
+          "team_score": 26,
+          "opp_score": 23,
+          "result": "W"
+        },
+        {
+          "week": 13,
+          "opponent": "PIT",
+          "home": false,
+          "team_score": 10,
+          "opp_score": 13,
+          "result": "L"
+        },
+        {
+          "week": 14,
+          "opponent": "WAS",
+          "home": false,
+          "team_score": 19,
+          "opp_score": 22,
+          "result": "L"
+        },
+        {
+          "week": 15,
+          "opponent": "JAX",
+          "home": true,
+          "team_score": 10,
+          "opp_score": 16,
+          "result": "L"
+        },
+        {
+          "week": 16,
+          "opponent": "PHI",
+          "home": false,
+          "team_score": 17,
+          "opp_score": 13,
+          "result": "W"
         }
       ]
     },
@@ -647,9 +812,9 @@
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/dal.png",
       "record": {
         "wins": 5,
-        "losses": 9,
+        "losses": 10,
         "ties": 0,
-        "pct": 0.357
+        "pct": 0.333
       },
       "this_week_delta": -1,
       "game_log": [
@@ -764,130 +929,13 @@
           "team_score": 23,
           "opp_score": 30,
           "result": "L"
-        }
-      ]
-    },
-    {
-      "team": "HOU",
-      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/hou.png",
-      "record": {
-        "wins": 5,
-        "losses": 9,
-        "ties": 0,
-        "pct": 0.357
-      },
-      "this_week_delta": -1,
-      "game_log": [
-        {
-          "week": 1,
-          "opponent": "BUF",
-          "home": true,
-          "team_score": 31,
-          "opp_score": 36,
-          "result": "L"
         },
         {
-          "week": 2,
-          "opponent": "CIN",
-          "home": true,
-          "team_score": 6,
-          "opp_score": 20,
-          "result": "L"
-        },
-        {
-          "week": 3,
-          "opponent": "IND",
-          "home": false,
-          "team_score": 17,
-          "opp_score": 19,
-          "result": "L"
-        },
-        {
-          "week": 4,
-          "opponent": "DAL",
-          "home": true,
-          "team_score": 30,
-          "opp_score": 34,
-          "result": "L"
-        },
-        {
-          "week": 5,
-          "opponent": "TEN",
-          "home": false,
-          "team_score": 26,
-          "opp_score": 3,
-          "result": "W"
-        },
-        {
-          "week": 6,
+          "week": 16,
           "opponent": "JAX",
-          "home": false,
-          "team_score": 34,
-          "opp_score": 31,
-          "result": "W"
-        },
-        {
-          "week": 7,
-          "opponent": "NYG",
           "home": true,
-          "team_score": 21,
-          "opp_score": 27,
-          "result": "L"
-        },
-        {
-          "week": 9,
-          "opponent": "LAC",
-          "home": false,
-          "team_score": 44,
-          "opp_score": 22,
-          "result": "W"
-        },
-        {
-          "week": 10,
-          "opponent": "CLE",
-          "home": false,
           "team_score": 24,
-          "opp_score": 27,
-          "result": "L"
-        },
-        {
-          "week": 11,
-          "opponent": "IND",
-          "home": true,
-          "team_score": 26,
-          "opp_score": 3,
-          "result": "W"
-        },
-        {
-          "week": 12,
-          "opponent": "BAL",
-          "home": true,
-          "team_score": 26,
-          "opp_score": 23,
-          "result": "W"
-        },
-        {
-          "week": 13,
-          "opponent": "PIT",
-          "home": false,
-          "team_score": 10,
-          "opp_score": 13,
-          "result": "L"
-        },
-        {
-          "week": 14,
-          "opponent": "WAS",
-          "home": false,
-          "team_score": 19,
-          "opp_score": 22,
-          "result": "L"
-        },
-        {
-          "week": 15,
-          "opponent": "JAX",
-          "home": true,
-          "team_score": 10,
-          "opp_score": 16,
+          "opp_score": 30,
           "result": "L"
         }
       ]
@@ -898,10 +946,10 @@
       "team": "BUF",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/buf.png",
       "record": {
-        "wins": 12,
+        "wins": 13,
         "losses": 2,
         "ties": 0,
-        "pct": 0.857
+        "pct": 0.867
       },
       "this_week_delta": 1,
       "game_log": [
@@ -1016,6 +1064,14 @@
           "team_score": 34,
           "opp_score": 28,
           "result": "W"
+        },
+        {
+          "week": 16,
+          "opponent": "DEN",
+          "home": false,
+          "team_score": 24,
+          "opp_score": 20,
+          "result": "W"
         }
       ]
     },
@@ -1023,12 +1079,12 @@
       "team": "KC",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/kc.png",
       "record": {
-        "wins": 9,
+        "wins": 10,
         "losses": 5,
         "ties": 0,
-        "pct": 0.643
+        "pct": 0.667
       },
-      "this_week_delta": -1,
+      "this_week_delta": 1,
       "game_log": [
         {
           "week": 1,
@@ -1141,6 +1197,14 @@
           "team_score": 20,
           "opp_score": 23,
           "result": "L"
+        },
+        {
+          "week": 16,
+          "opponent": "SF",
+          "home": true,
+          "team_score": 20,
+          "opp_score": 9,
+          "result": "W"
         }
       ]
     },
@@ -1149,11 +1213,11 @@
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lar.png",
       "record": {
         "wins": 8,
-        "losses": 6,
+        "losses": 7,
         "ties": 0,
-        "pct": 0.571
+        "pct": 0.533
       },
-      "this_week_delta": 1,
+      "this_week_delta": -1,
       "game_log": [
         {
           "week": 1,
@@ -1266,6 +1330,14 @@
           "team_score": 30,
           "opp_score": 23,
           "result": "W"
+        },
+        {
+          "week": 16,
+          "opponent": "SEA",
+          "home": false,
+          "team_score": 13,
+          "opp_score": 20,
+          "result": "L"
         }
       ]
     },
@@ -1274,11 +1346,11 @@
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ne.png",
       "record": {
         "wins": 8,
-        "losses": 6,
+        "losses": 7,
         "ties": 0,
-        "pct": 0.571
+        "pct": 0.533
       },
-      "this_week_delta": 1,
+      "this_week_delta": -1,
       "game_log": [
         {
           "week": 1,
@@ -1391,6 +1463,14 @@
           "team_score": 23,
           "opp_score": 20,
           "result": "W"
+        },
+        {
+          "week": 16,
+          "opponent": "NYJ",
+          "home": false,
+          "team_score": 0,
+          "opp_score": 34,
+          "result": "L"
         }
       ]
     },
@@ -1398,12 +1478,12 @@
       "team": "BAL",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/bal.png",
       "record": {
-        "wins": 4,
+        "wins": 5,
         "losses": 9,
         "ties": 1,
-        "pct": 0.321
+        "pct": 0.367
       },
-      "this_week_delta": 0,
+      "this_week_delta": 1,
       "game_log": [
         {
           "week": 1,
@@ -1516,6 +1596,14 @@
           "team_score": 13,
           "opp_score": 13,
           "result": "T"
+        },
+        {
+          "week": 16,
+          "opponent": "CLE",
+          "home": true,
+          "team_score": 23,
+          "opp_score": 20,
+          "result": "W"
         }
       ]
     },
@@ -1524,9 +1612,9 @@
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/phi.png",
       "record": {
         "wins": 4,
-        "losses": 10,
+        "losses": 11,
         "ties": 0,
-        "pct": 0.286
+        "pct": 0.267
       },
       "this_week_delta": -1,
       "game_log": [
@@ -1641,6 +1729,14 @@
           "team_score": 17,
           "opp_score": 25,
           "result": "L"
+        },
+        {
+          "week": 16,
+          "opponent": "HOU",
+          "home": true,
+          "team_score": 13,
+          "opp_score": 17,
+          "result": "L"
         }
       ]
     },
@@ -1648,12 +1744,12 @@
       "team": "LAC",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lac.png",
       "record": {
-        "wins": 2,
+        "wins": 3,
         "losses": 12,
         "ties": 0,
-        "pct": 0.143
+        "pct": 0.2
       },
-      "this_week_delta": -1,
+      "this_week_delta": 1,
       "game_log": [
         {
           "week": 1,
@@ -1766,6 +1862,14 @@
           "team_score": 21,
           "opp_score": 31,
           "result": "L"
+        },
+        {
+          "week": 16,
+          "opponent": "MIA",
+          "home": false,
+          "team_score": 22,
+          "opp_score": 20,
+          "result": "W"
         }
       ]
     }
@@ -1785,7 +1889,8 @@
     12,
     13,
     14,
-    15
+    15,
+    16
   ],
   "weekly_counts_left": [
     4,
@@ -1802,7 +1907,8 @@
     3,
     4,
     5,
-    5
+    5,
+    3
   ],
   "weekly_counts_right": [
     4,
@@ -1819,7 +1925,8 @@
     4,
     2,
     2,
-    3
+    3,
+    4
   ],
   "cumulative_left": [
     4,
@@ -1836,7 +1943,8 @@
     50,
     54,
     59,
-    64
+    64,
+    67
   ],
   "cumulative_right": [
     4,
@@ -1853,6 +1961,7 @@
     40,
     42,
     44,
-    47
+    47,
+    51
   ]
 }
