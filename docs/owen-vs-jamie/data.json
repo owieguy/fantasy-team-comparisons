@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "generated_at": "2026-12-28T23:56:54.393595+00:00",
+  "generated_at": "2026-12-29T16:30:04.624095+00:00",
   "display_week": 16,
   "owner_left": "Owen",
   "owner_right": "Jamie",
@@ -11,10 +11,10 @@
     "pct": 0.51
   },
   "totals_right": {
-    "wins": 65,
+    "wins": 66,
     "losses": 39,
     "ties": 0,
-    "pct": 0.625
+    "pct": 0.629
   },
   "rows_left": [
     {
@@ -1087,12 +1087,12 @@
       "team": "DET",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/det.png",
       "record": {
-        "wins": 11,
+        "wins": 12,
         "losses": 3,
         "ties": 0,
-        "pct": 0.786
+        "pct": 0.8
       },
-      "this_week_delta": null,
+      "this_week_delta": 1,
       "game_log": [
         {
           "week": 1,
@@ -1204,6 +1204,14 @@
           "home": false,
           "team_score": 27,
           "opp_score": 24,
+          "result": "W"
+        },
+        {
+          "week": 16,
+          "opponent": "NYG",
+          "home": true,
+          "team_score": 17,
+          "opp_score": 10,
           "result": "W"
         }
       ]
@@ -1926,7 +1934,7 @@
     2,
     4,
     5,
-    3
+    4
   ],
   "cumulative_left": [
     5,
@@ -1962,6 +1970,6 @@
     53,
     57,
     62,
-    65
+    66
   ]
 }

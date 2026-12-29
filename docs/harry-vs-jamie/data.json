@@ -1,14 +1,14 @@
 {
   "season": 2026,
-  "generated_at": "2026-12-28T23:56:54.394377+00:00",
+  "generated_at": "2026-12-29T16:30:04.624729+00:00",
   "display_week": 16,
   "owner_left": "Harry",
   "owner_right": "Jamie",
   "totals_left": {
-    "wins": 67,
+    "wins": 68,
     "losses": 37,
     "ties": 0,
-    "pct": 0.644
+    "pct": 0.648
   },
   "totals_right": {
     "wins": 51,
@@ -154,12 +154,12 @@
       "team": "DET",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/det.png",
       "record": {
-        "wins": 11,
+        "wins": 12,
         "losses": 3,
         "ties": 0,
-        "pct": 0.786
+        "pct": 0.8
       },
-      "this_week_delta": null,
+      "this_week_delta": 1,
       "game_log": [
         {
           "week": 1,
@@ -271,6 +271,14 @@
           "home": false,
           "team_score": 27,
           "opp_score": 24,
+          "result": "W"
+        },
+        {
+          "week": 16,
+          "opponent": "NYG",
+          "home": true,
+          "team_score": 17,
+          "opp_score": 10,
           "result": "W"
         }
       ]
@@ -1908,7 +1916,7 @@
     4,
     5,
     5,
-    3
+    4
   ],
   "weekly_counts_right": [
     4,
@@ -1944,7 +1952,7 @@
     54,
     59,
     64,
-    67
+    68
   ],
   "cumulative_right": [
     4,
